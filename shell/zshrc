@@ -1,22 +1,46 @@
 # ─────────────────────────────────────────────────────────────
-#  PATH / Homebrew
+#  PATH / Homebrew (equivalent to `brew shellenv`, without a subprocess)
 # ─────────────────────────────────────────────────────────────
-export PATH="${HOMEBREW_PREFIX}/opt/openssl/bin:$PATH"
-export PATH="/opt/homebrew/bin:$PATH"
-eval "$(/opt/homebrew/bin/brew shellenv)"
+export HOMEBREW_PREFIX="/opt/homebrew"
+export HOMEBREW_CELLAR="$HOMEBREW_PREFIX/Cellar"
+export HOMEBREW_REPOSITORY="$HOMEBREW_PREFIX"
+fpath=("$HOMEBREW_PREFIX/share/zsh/site-functions" $fpath)
+export INFOPATH="$HOMEBREW_PREFIX/share/info:${INFOPATH:-}"
+export PATH="$HOMEBREW_PREFIX/bin:$HOMEBREW_PREFIX/sbin:$PATH"
+export PATH="$HOMEBREW_PREFIX/opt/openssl/bin:$PATH"
 
 # ─────────────────────────────────────────────────────────────
 #  Node (nvm) / Rust / Ruby / mise version managers
 # ─────────────────────────────────────────────────────────────
 export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # load nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # nvm completion
+
+# Keep the default Node version available without paying NVM's startup cost.
+# The full NVM implementation and its completion are loaded on first use.
+if [[ -r "$NVM_DIR/alias/default" ]]; then
+  _nvm_default="$(<"$NVM_DIR/alias/default")"
+  if [[ "$_nvm_default" == <-> ]]; then
+    _nvm_versions=("$NVM_DIR"/versions/node/v${_nvm_default}.*(Nn))
+    if (( ${#_nvm_versions} )); then
+      export NVM_BIN="${_nvm_versions[-1]}/bin"
+      export NVM_INC="${_nvm_versions[-1]}/include/node"
+      export PATH="$NVM_BIN:$PATH"
+    fi
+  fi
+  unset _nvm_default _nvm_versions
+fi
+
+nvm() {
+  unfunction nvm
+  [ -s "$NVM_DIR/nvm.sh" ] && source "$NVM_DIR/nvm.sh"
+  [ -s "$NVM_DIR/bash_completion" ] && source "$NVM_DIR/bash_completion"
+  nvm "$@"
+}
 
 export PATH="/opt/homebrew/opt/rustup/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 
 eval "$(mise activate zsh)"
-if command -v rbenv >/dev/null 2>&1; then
+if [[ -z ${RBENV_SHELL:-} ]] && command -v rbenv >/dev/null 2>&1; then
   eval "$(rbenv init -)"
 fi
 
@@ -43,9 +67,8 @@ ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#928374"
 
 # ─────────────────────────────────────────────────────────────
-#  thefuck + starship prompt
+#  starship prompt
 # ─────────────────────────────────────────────────────────────
-eval "$(thefuck --alias)"
 eval "$(starship init zsh)"
 
 # ─────────────────────────────────────────────────────────────
