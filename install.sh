@@ -98,6 +98,7 @@ link tmux/tmux.conf               "$HOME/.tmux.conf"
 link aerospace/aerospace.toml     "$HOME/.aerospace.toml"
 link config/starship.toml         "$HOME/.config/starship.toml"
 link config/ghostty/config        "$HOME/.config/ghostty/config"
+link config/rex/init.lua          "$HOME/.config/rex/init.lua"
 link config/zed/settings.json     "$HOME/.config/zed/settings.json"
 link config/karabiner/karabiner.json "$HOME/.config/karabiner/karabiner.json"
 # clangd reads its user config from the platform preferences dir on macOS,
