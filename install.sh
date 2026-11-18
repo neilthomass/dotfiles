@@ -8,6 +8,7 @@
 #   4. Symlink config files into place (backing up anything already there)
 #   5. Generate ~/.gitconfig from a template (prompts for identity)
 #   6. Apply macOS system defaults (fast key repeat, etc.)
+#   7. Restore Rex appearance and install a local licensed Berkeley Mono font
 #
 # Safe to re-run: it's idempotent and backs up existing files before linking.
 
@@ -133,6 +134,18 @@ bold "==> macOS defaults"
 defaults write NSGlobalDomain KeyRepeat -int 1
 defaults write NSGlobalDomain InitialKeyRepeat -int 15
 ok "fast key repeat enabled (KeyRepeat=1) — log out/in for it to take effect"
+
+bold "==> Rex appearance and font"
+if python3 "$DOTFILES/scripts/setup-rex.py"; then
+    ok "Rex appearance configured"
+else
+    rex_status=$?
+    if [ "$rex_status" -eq 2 ]; then
+        info "Quit Rex, then run: python3 \"$DOTFILES/scripts/setup-rex.py\""
+    else
+        exit "$rex_status"
+    fi
+fi
 
 echo
 bold "All done!"

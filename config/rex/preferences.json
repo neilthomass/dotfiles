@@ -1,0 +1,22 @@
+{
+  "Workspace.appearance": "dark",
+  "Workspace.interfaceStyle": "useTheme",
+  "Workspace.terminalFontName": "Berkeley Mono",
+  "Workspace.inactivePaneFadeMode": "none",
+  "Workspace.terminalPaddingColor": "extend",
+  "Workspace.paneDensity": "compact",
+  "Workspace.paneHeaderVisibility": "always",
+  "Workspace.showsPaneHeaders": true,
+  "Workspace.toolbarBehavior": "hidden",
+  "Workspace.tabStyle": "vertical",
+  "Workspace.sidebarPosition": "left",
+  "Workspace.sidebarTextPointSize": 13.0,
+  "Workspace.sidebarShowsActivity": false,
+  "Workspace.cursorShadersEnabled": false,
+  "Workspace.terminalCursorStyle": "underline",
+  "Workspace.terminalCursorStyleForced": false,
+  "Workspace.terminalCursorBlinkIntervalMilliseconds": 750,
+  "Workspace.terminalCursorBlinkUsesCustomInterval": false,
+  "Workspace.animationStyle": "off",
+  "Workspace.usesStandardInactiveWindowPaneStyles": false
+}
