@@ -1,0 +1,24 @@
+// tmux pane controls: press Ctrl+B, release, then the second key.
+// Resize uses Zed units: h/l narrow/widen, j/k grow/shrink height.
+// Zed chords require the prefix for each resize; tmux repeat mode is not replicated.
+[
+  {
+    "context": "Pane || (Editor && mode == full) || Terminal",
+    "bindings": {
+      "ctrl-b -": "pane::SplitDown",
+      "ctrl-b =": "pane::SplitRight",
+      "ctrl-b h": "workspace::ActivatePaneLeft",
+      "ctrl-b j": "workspace::ActivatePaneDown",
+      "ctrl-b k": "workspace::ActivatePaneUp",
+      "ctrl-b l": "workspace::ActivatePaneRight",
+      "ctrl-b left": "workspace::ActivatePaneLeft",
+      "ctrl-b down": "workspace::ActivatePaneDown",
+      "ctrl-b up": "workspace::ActivatePaneUp",
+      "ctrl-b right": "workspace::ActivatePaneRight",
+      "ctrl-b ctrl-h": "vim::ResizePaneLeft",
+      "ctrl-b ctrl-j": "vim::ResizePaneUp",
+      "ctrl-b ctrl-k": "vim::ResizePaneDown",
+      "ctrl-b ctrl-l": "vim::ResizePaneRight"
+    }
+  }
+]

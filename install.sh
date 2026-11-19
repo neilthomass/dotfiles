@@ -7,7 +7,7 @@
 #   3. Install nvm + tmux's plugin manager (TPM)
 #   4. Symlink config files into place (backing up anything already there)
 #   5. Generate ~/.gitconfig from a template (prompts for identity)
-#   6. Apply macOS system defaults (fast key repeat, etc.)
+#   6. Restore saved macOS preferences and default file associations
 #   7. Restore Rex appearance and install a local licensed Berkeley Mono font
 #
 # Safe to re-run: it's idempotent and backs up existing files before linking.
@@ -101,7 +101,14 @@ link config/starship.toml         "$HOME/.config/starship.toml"
 link config/ghostty/config        "$HOME/.config/ghostty/config"
 link config/rex/init.lua          "$HOME/.config/rex/init.lua"
 link config/zed/settings.json     "$HOME/.config/zed/settings.json"
+link config/zed/keymap.json       "$HOME/.config/zed/keymap.json"
 link config/karabiner/karabiner.json "$HOME/.config/karabiner/karabiner.json"
+VORSSAINT_CONFIG_ROOT="${XDG_CONFIG_HOME:-$HOME/.config}"
+case "$VORSSAINT_CONFIG_ROOT" in
+    /*) ;;
+    *) VORSSAINT_CONFIG_ROOT="$HOME/.config" ;;
+esac
+link config/vorssaint/settings.plist "$VORSSAINT_CONFIG_ROOT/vorssaint/settings.plist"
 # clangd reads its user config from the platform preferences dir on macOS,
 # NOT ~/.config/clangd — a file placed there is silently ignored.
 link clangd/config.yaml           "$HOME/Library/Preferences/clangd/config.yaml"
@@ -128,12 +135,10 @@ fi
 #  6. macOS system defaults
 # ─────────────────────────────────────────────────────────────
 bold "==> macOS defaults"
-# Fast delete / key repeat: hold a key (e.g. backspace) and it repeats at the
-# fastest rate macOS allows. KeyRepeat is the repeat interval (1 = fastest);
-# InitialKeyRepeat is the delay before repeating kicks in (lower = snappier).
-defaults write NSGlobalDomain KeyRepeat -int 1
-defaults write NSGlobalDomain InitialKeyRepeat -int 15
-ok "fast key repeat enabled (KeyRepeat=1) — log out/in for it to take effect"
+duti "$DOTFILES/config/default-apps.duti"
+ok "Zed is the default text and source-code editor"
+bash "$DOTFILES/macos/apply.sh"
+ok "saved macOS preferences restored"
 
 bold "==> Rex appearance and font"
 if python3 "$DOTFILES/scripts/setup-rex.py"; then

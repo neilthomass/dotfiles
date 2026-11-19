@@ -6,6 +6,7 @@
 brew "ccache"            # compiler cache
 brew "cmake"             # build system
 brew "curl"              # HTTP client
+brew "duti"              # macOS default file associations
 brew "fswatch"           # filesystem watcher
 brew "gcc"               # GNU compiler + libstdc++ (clangd needs it for <bits/stdc++.h>)
 brew "gh"                # GitHub CLI
@@ -41,6 +42,6 @@ tap "nikitabobko/tap"         # source for aerospace
 cask "nikitabobko/tap/aerospace" # i3-like tiling window manager
 cask "ghostty"                # GPU terminal emulator
 cask "karabiner-elements"     # keyboard customizer
-cask "stats"                  # menu-bar system monitor
 cask "visual-studio-code"     # VS Code
+cask "vorssaint"             # menu-bar toolkit
 cask "zed"                    # Zed editor

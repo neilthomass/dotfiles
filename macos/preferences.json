@@ -1,0 +1,981 @@
+{
+  "format": 1,
+  "macos_version": "26.6.1",
+  "preferences": [
+    {
+      "current_host": false,
+      "domain": "NSGlobalDomain",
+      "values": {
+        "AppleAccentColor": 0,
+        "AppleActionOnDoubleClick": null,
+        "AppleAquaColorVariant": 1,
+        "AppleHighlightColor": "1.000000 0.733333 0.721569 Red",
+        "AppleInterfaceStyle": "Dark",
+        "AppleInterfaceStyleSwitchesAutomatically": null,
+        "AppleKeyboardUIMode": 1,
+        "AppleMenuBarVisibleInFullscreen": null,
+        "AppleMiniaturizeOnDoubleClick": false,
+        "ApplePressAndHoldEnabled": null,
+        "AppleReduceDesktopTinting": false,
+        "AppleScrollerPagingBehavior": null,
+        "AppleShowAllExtensions": null,
+        "AppleShowScrollBars": null,
+        "AppleWindowTabbingMode": "always",
+        "InitialKeyRepeat": 15,
+        "KeyRepeat": 1,
+        "NSAutomaticCapitalizationEnabled": true,
+        "NSAutomaticDashSubstitutionEnabled": null,
+        "NSAutomaticInlinePredictionEnabled": null,
+        "NSAutomaticPeriodSubstitutionEnabled": true,
+        "NSAutomaticQuoteSubstitutionEnabled": null,
+        "NSAutomaticSpellingCorrectionEnabled": null,
+        "NSAutomaticTextCompletionEnabled": null,
+        "NSAutomaticWindowAnimationsEnabled": null,
+        "NSCloseAlwaysConfirmsChanges": null,
+        "NSDisableAutomaticTermination": null,
+        "NSDocumentSaveNewDocumentsToCloud": null,
+        "NSNavPanelExpandedStateForSaveMode": null,
+        "NSNavPanelExpandedStateForSaveMode2": null,
+        "NSQuitAlwaysKeepsWindows": null,
+        "NSTableViewDefaultSizeMode": 2,
+        "NSUserKeyEquivalents": null,
+        "NSWindowResizeTime": null,
+        "PMPrintingExpandedStateForPrint": null,
+        "PMPrintingExpandedStateForPrint2": null,
+        "_HIHideMenuBar": null,
+        "com.apple.keyboard.fnState": false,
+        "com.apple.mouse.doubleClickThreshold": null,
+        "com.apple.mouse.scaling": 3.0,
+        "com.apple.scrollwheel.scaling": null,
+        "com.apple.sound.beep.flash": 0,
+        "com.apple.sound.beep.sound": "/System/Library/Sounds/Hero.aiff",
+        "com.apple.sound.beep.volume": null,
+        "com.apple.sound.uiaudio.enabled": 0,
+        "com.apple.springing.delay": 0.5,
+        "com.apple.springing.enabled": true,
+        "com.apple.swipescrolldirection": null,
+        "com.apple.trackpad.forceClick": true,
+        "com.apple.trackpad.scaling": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.AppleMultitouchMouse",
+      "values": {
+        "MouseButtonDivision": 55,
+        "MouseButtonMode": "OneButton",
+        "MouseHorizontalScroll": true,
+        "MouseMomentumScroll": true,
+        "MouseOneFingerDoubleTapGesture": 0,
+        "MouseTwoFingerDoubleTapGesture": 3,
+        "MouseTwoFingerHorizSwipeGesture": 2,
+        "MouseVerticalScroll": true
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.AppleMultitouchTrackpad",
+      "values": {
+        "ActuateDetents": 1,
+        "Clicking": 0,
+        "DragLock": 0,
+        "Dragging": 0,
+        "FirstClickThreshold": 2,
+        "ForceSuppressed": false,
+        "SecondClickThreshold": 2,
+        "TrackpadCornerSecondaryClick": 0,
+        "TrackpadFiveFingerPinchGesture": 2,
+        "TrackpadFourFingerHorizSwipeGesture": 2,
+        "TrackpadFourFingerPinchGesture": 2,
+        "TrackpadFourFingerVertSwipeGesture": 2,
+        "TrackpadHandResting": true,
+        "TrackpadHorizScroll": 1,
+        "TrackpadMomentumScroll": true,
+        "TrackpadPinch": 1,
+        "TrackpadRightClick": true,
+        "TrackpadRotate": 1,
+        "TrackpadScroll": true,
+        "TrackpadThreeFingerDrag": false,
+        "TrackpadThreeFingerHorizSwipeGesture": 2,
+        "TrackpadThreeFingerTapGesture": 0,
+        "TrackpadThreeFingerVertSwipeGesture": 2,
+        "TrackpadTwoFingerDoubleTapGesture": 1,
+        "TrackpadTwoFingerFromRightEdgeSwipeGesture": 3,
+        "USBMouseStopsTrackpad": 0
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.Passwords",
+      "values": {
+        "NSStatusItem Visible Item-0": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.TextInputMenuAgent",
+      "values": {
+        "NSStatusItem Visible Item-0": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.WindowManager",
+      "values": {
+        "AppWindowGroupingBehavior": 1,
+        "AutoHide": true,
+        "EnableStandardClickToShowDesktop": false,
+        "EnableTiledWindowMargins": false,
+        "EnableTilingByEdgeDrag": null,
+        "EnableTilingOptionAccelerator": false,
+        "EnableTopTilingByEdgeDrag": null,
+        "EnableTopTilingByEdgeDragToFill": null,
+        "GloballyEnabled": null,
+        "HideDesktop": true,
+        "StageManagerHideWidgets": false,
+        "StandardHideDesktopIcons": true,
+        "StandardHideWidgets": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.controlcenter",
+      "values": {
+        "AccessibilityShortcuts": null,
+        "AirDrop": null,
+        "Battery": null,
+        "BatteryShowPercentage": null,
+        "Bluetooth": null,
+        "Display": null,
+        "FocusModes": null,
+        "KeyboardBrightness": null,
+        "NSStatusItem Preferred Position Battery": 208.0,
+        "NSStatusItem Preferred Position BentoBox": 142.0,
+        "NSStatusItem Preferred Position BentoBox-0": 224.0,
+        "NSStatusItem Preferred Position FocusModes": 274.0,
+        "NSStatusItem Preferred Position NowPlaying": 326.0,
+        "NSStatusItem Preferred Position ScreenMirroring": 370.0,
+        "NSStatusItem Preferred Position Shortcuts": 392.0,
+        "NSStatusItem Preferred Position Sound": 405.0,
+        "NSStatusItem Preferred Position UserSwitcher": 326.0,
+        "NSStatusItem Preferred Position WiFi": 288.0,
+        "NSStatusItem Visible BentoBox": true,
+        "NSStatusItem Visible Item-0": false,
+        "NSStatusItem Visible Item-1": false,
+        "NSStatusItem Visible Item-10": false,
+        "NSStatusItem Visible Item-2": false,
+        "NSStatusItem Visible Item-3": false,
+        "NSStatusItem Visible Item-4": false,
+        "NSStatusItem Visible Item-5": false,
+        "NSStatusItem Visible Item-6": false,
+        "NSStatusItem Visible Item-7": false,
+        "NSStatusItem Visible Item-8": false,
+        "NSStatusItem Visible Item-9": false,
+        "NSStatusItem Visible ScreenMirroring": false,
+        "NSStatusItem Visible Shortcuts": true,
+        "NSStatusItem Visible Sound": false,
+        "NSStatusItem VisibleCC Battery": true,
+        "NSStatusItem VisibleCC BentoBox-0": true,
+        "NSStatusItem VisibleCC Clock": true,
+        "NSStatusItem VisibleCC FocusModes": true,
+        "NSStatusItem VisibleCC NowPlaying": true,
+        "NSStatusItem VisibleCC UserSwitcher": false,
+        "NSStatusItem VisibleCC WiFi": true,
+        "NowPlaying": null,
+        "RemoteLiveActivitiesEnabled": true,
+        "ScreenMirroring": null,
+        "SolariumBentoBox": null,
+        "Sound": null,
+        "UserSwitcher": null,
+        "VoiceControl": null,
+        "WiFi": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.desktopservices",
+      "values": {
+        "DSDontWriteNetworkStores": null,
+        "DSDontWriteUSBStores": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.dock",
+      "values": {
+        "autohide": true,
+        "autohide-delay": null,
+        "autohide-time-modifier": null,
+        "expose-animation-duration": null,
+        "expose-group-apps": null,
+        "largesize": 47.0,
+        "launchanim": false,
+        "magnification": true,
+        "mineffect": null,
+        "minimize-to-application": false,
+        "mru-spaces": null,
+        "orientation": "bottom",
+        "persistent-apps": [
+          {
+            "tile-data": {
+              "bundle-identifier": "com.apple.apps.launcher",
+              "file-data": {
+                "_CFURLString": "file:///System/Applications/Apps.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Apps",
+              "file-type": 169
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.adobe.mas.lightroomCC",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Adobe%20Lightroom.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Adobe Lightroom",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.adobe.Photoshop",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Adobe%20Photoshop%202025/Adobe%20Photoshop%202025.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Adobe Photoshop 2025",
+              "file-type": 1
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.google.Chrome",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Google%20Chrome.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Google Chrome",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.superlogical.rex",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Rex%20Beta.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Rex Beta",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.openai.codex",
+              "file-data": {
+                "_CFURLString": "file:///Applications/ChatGPT.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "ChatGPT",
+              "file-type": 1
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "notion.id",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Notion.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Notion",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.anthropic.claudefordesktop",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Claude.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Claude",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "md.obsidian",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Obsidian.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Obsidian",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.todesktop.230313mzl4w4u92",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Cursor.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Cursor",
+              "file-type": 41
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "dev.zed.Zed",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Zed.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Zed",
+              "file-type": 1
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.goodnotesapp.x",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Goodnotes.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Goodnotes",
+              "file-type": 1
+            },
+            "tile-type": "file-tile"
+          },
+          {
+            "tile-data": {
+              "bundle-identifier": "com.spotify.client",
+              "file-data": {
+                "_CFURLString": "file:///Applications/Spotify.app/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Spotify",
+              "file-type": 1
+            },
+            "tile-type": "file-tile"
+          }
+        ],
+        "persistent-others": [
+          {
+            "tile-data": {
+              "arrangement": 2,
+              "displayas": 0,
+              "file-data": {
+                "_CFURLString": "file://${HOME_URL}/Downloads/",
+                "_CFURLStringType": 15
+              },
+              "file-label": "Downloads",
+              "file-type": 2,
+              "preferreditemsize": -1,
+              "showas": 1
+            },
+            "tile-type": "directory-tile"
+          }
+        ],
+        "pinning": null,
+        "scroll-to-open": null,
+        "show-process-indicators": null,
+        "show-recents": false,
+        "showAppExposeGestureEnabled": null,
+        "showhidden": null,
+        "static-only": null,
+        "tilesize": 40.0,
+        "workspaces-auto-swoosh": null,
+        "wvous-bl-corner": null,
+        "wvous-bl-modifier": null,
+        "wvous-br-corner": 1,
+        "wvous-br-modifier": 0,
+        "wvous-tl-corner": 5,
+        "wvous-tl-modifier": 0,
+        "wvous-tr-corner": 12,
+        "wvous-tr-modifier": 0
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.driver.AppleBluetoothMultitouch.mouse",
+      "values": {
+        "MouseButtonDivision": 55,
+        "MouseButtonMode": "OneButton",
+        "MouseHorizontalScroll": true,
+        "MouseMomentumScroll": true,
+        "MouseOneFingerDoubleTapGesture": 0,
+        "MouseTwoFingerDoubleTapGesture": 3,
+        "MouseTwoFingerHorizSwipeGesture": 2,
+        "MouseVerticalScroll": true
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.driver.AppleBluetoothMultitouch.trackpad",
+      "values": {
+        "ActuateDetents": null,
+        "Clicking": 0,
+        "DragLock": 0,
+        "Dragging": 0,
+        "FirstClickThreshold": null,
+        "ForceSuppressed": null,
+        "SecondClickThreshold": null,
+        "TrackpadCornerSecondaryClick": 0,
+        "TrackpadFiveFingerPinchGesture": 2,
+        "TrackpadFourFingerHorizSwipeGesture": 2,
+        "TrackpadFourFingerPinchGesture": 2,
+        "TrackpadFourFingerVertSwipeGesture": 2,
+        "TrackpadHandResting": true,
+        "TrackpadHorizScroll": 1,
+        "TrackpadMomentumScroll": true,
+        "TrackpadPinch": 1,
+        "TrackpadRightClick": true,
+        "TrackpadRotate": 1,
+        "TrackpadScroll": true,
+        "TrackpadThreeFingerDrag": false,
+        "TrackpadThreeFingerHorizSwipeGesture": 2,
+        "TrackpadThreeFingerTapGesture": 0,
+        "TrackpadThreeFingerVertSwipeGesture": 2,
+        "TrackpadTwoFingerDoubleTapGesture": 1,
+        "TrackpadTwoFingerFromRightEdgeSwipeGesture": 3,
+        "USBMouseStopsTrackpad": 0
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.finder",
+      "values": {
+        "AppleShowAllFiles": null,
+        "CreateDesktop": null,
+        "DesktopViewSettings": {
+          "GroupBy": "Kind",
+          "IconViewSettings": {
+            "arrangeBy": "dateAdded",
+            "backgroundColorBlue": 1.0,
+            "backgroundColorGreen": 1.0,
+            "backgroundColorRed": 1.0,
+            "backgroundType": 0,
+            "gridOffsetX": 0.0,
+            "gridOffsetY": 0.0,
+            "gridSpacing": 54.0,
+            "iconSize": 64.0,
+            "labelOnBottom": true,
+            "showIconPreview": true,
+            "showItemInfo": false,
+            "textSize": 12.0,
+            "viewOptionsVersion": 1
+          }
+        },
+        "DisableAllAnimations": null,
+        "FXArrangeGroupViewBy": "Name",
+        "FXDefaultSearchScope": null,
+        "FXEnableExtensionChangeWarning": null,
+        "FXPreferredGroupBy": "Kind",
+        "FXPreferredViewStyle": "clmv",
+        "FXRemoveOldTrashItems": null,
+        "NewWindowTarget": null,
+        "NewWindowTargetPath": null,
+        "ShowExternalHardDrivesOnDesktop": true,
+        "ShowHardDrivesOnDesktop": false,
+        "ShowMountedServersOnDesktop": null,
+        "ShowPathbar": null,
+        "ShowRemovableMediaOnDesktop": true,
+        "ShowSidebar": true,
+        "ShowStatusBar": null,
+        "ShowTabView": null,
+        "StandardViewOptions": {
+          "ColumnViewOptions": {
+            "ArrangeBy": "dnam",
+            "ColumnShowFolderArrow": true,
+            "ColumnShowIcons": true,
+            "ColumnWidth": 245,
+            "FontSize": 13,
+            "PreviewDisclosureState": true,
+            "SharedArrangeBy": "kipl",
+            "ShowIconThumbnails": true,
+            "ShowPreview": true
+          },
+          "GalleryViewOptions": {
+            "ShowPreviewPane": true,
+            "ShowTitles": false
+          }
+        },
+        "StandardViewSettings": {
+          "ExtendedListViewSettingsV2": {
+            "calculateAllSizes": false,
+            "columns": [
+              {
+                "ascending": true,
+                "identifier": "name",
+                "visible": true,
+                "width": 300
+              },
+              {
+                "ascending": false,
+                "identifier": "dateModified",
+                "visible": true,
+                "width": 181
+              },
+              {
+                "ascending": false,
+                "identifier": "dateCreated",
+                "visible": false,
+                "width": 181
+              },
+              {
+                "ascending": false,
+                "identifier": "size",
+                "visible": true,
+                "width": 97
+              },
+              {
+                "ascending": true,
+                "identifier": "kind",
+                "visible": true,
+                "width": 115
+              },
+              {
+                "ascending": true,
+                "identifier": "label",
+                "visible": false,
+                "width": 100
+              },
+              {
+                "ascending": true,
+                "identifier": "version",
+                "visible": false,
+                "width": 75
+              },
+              {
+                "ascending": true,
+                "identifier": "comments",
+                "visible": false,
+                "width": 300
+              },
+              {
+                "ascending": false,
+                "identifier": "dateLastOpened",
+                "visible": false,
+                "width": 200
+              },
+              {
+                "ascending": false,
+                "identifier": "shareOwner",
+                "visible": false,
+                "width": 200
+              },
+              {
+                "ascending": false,
+                "identifier": "shareLastEditor",
+                "visible": false,
+                "width": 200
+              }
+            ],
+            "iconSize": 16,
+            "showIconPreview": true,
+            "sortColumn": "name",
+            "textSize": 13,
+            "useRelativeDates": true,
+            "viewOptionsVersion": 1
+          },
+          "GalleryViewSettings": {
+            "arrangeBy": "name",
+            "iconSize": 48.0,
+            "showIconPreview": true,
+            "viewOptionsVersion": 1
+          },
+          "IconViewSettings": {
+            "arrangeBy": "none",
+            "backgroundColorBlue": 1.0,
+            "backgroundColorGreen": 1.0,
+            "backgroundColorRed": 1.0,
+            "backgroundType": 0,
+            "gridOffsetX": 0.0,
+            "gridOffsetY": 0.0,
+            "gridSpacing": 54.0,
+            "iconSize": 64.0,
+            "labelOnBottom": true,
+            "showIconPreview": true,
+            "showItemInfo": false,
+            "textSize": 12.0,
+            "viewOptionsVersion": 1
+          },
+          "ListViewSettings": {
+            "calculateAllSizes": false,
+            "columns": {
+              "comments": {
+                "ascending": true,
+                "index": 7,
+                "visible": false,
+                "width": 300
+              },
+              "dateCreated": {
+                "ascending": false,
+                "index": 2,
+                "visible": false,
+                "width": 181
+              },
+              "dateLastOpened": {
+                "ascending": false,
+                "index": 8,
+                "visible": false,
+                "width": 200
+              },
+              "dateModified": {
+                "ascending": false,
+                "index": 1,
+                "visible": true,
+                "width": 181
+              },
+              "kind": {
+                "ascending": true,
+                "index": 4,
+                "visible": true,
+                "width": 115
+              },
+              "label": {
+                "ascending": true,
+                "index": 5,
+                "visible": false,
+                "width": 100
+              },
+              "name": {
+                "ascending": true,
+                "index": 0,
+                "visible": true,
+                "width": 300
+              },
+              "size": {
+                "ascending": false,
+                "index": 3,
+                "visible": true,
+                "width": 97
+              },
+              "version": {
+                "ascending": true,
+                "index": 6,
+                "visible": false,
+                "width": 75
+              }
+            },
+            "iconSize": 16,
+            "showIconPreview": true,
+            "sortColumn": "name",
+            "textSize": 13,
+            "useRelativeDates": true,
+            "viewOptionsVersion": 1
+          },
+          "SettingsType": "StandardViewSettings"
+        },
+        "WarnOnEmptyTrash": null,
+        "_FXShowPosixPathInTitle": null,
+        "_FXSortFoldersFirst": null,
+        "_FXSortFoldersFirstOnDesktop": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.menuextra.clock",
+      "values": {
+        "DateFormat": null,
+        "FlashDateSeparators": null,
+        "IsAnalog": null,
+        "Show24Hour": null,
+        "ShowAMPM": true,
+        "ShowDate": 0,
+        "ShowDayOfMonth": null,
+        "ShowDayOfWeek": true,
+        "ShowSeconds": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.screencapture",
+      "values": {
+        "disable-shadow": null,
+        "include-date": null,
+        "location": null,
+        "name": null,
+        "show-thumbnail": null,
+        "type": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.spaces",
+      "values": {
+        "spans-displays": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.symbolichotkeys",
+      "values": {
+        "AppleSymbolicHotKeys": {
+          "118": {
+            "enabled": false,
+            "value": {
+              "parameters": [
+                65535,
+                18,
+                262144
+              ],
+              "type": "standard"
+            }
+          },
+          "119": {
+            "enabled": false,
+            "value": {
+              "parameters": [
+                65535,
+                19,
+                262144
+              ],
+              "type": "standard"
+            }
+          },
+          "15": {
+            "enabled": false
+          },
+          "16": {
+            "enabled": false
+          },
+          "164": {
+            "enabled": true,
+            "value": {
+              "parameters": [
+                8388608,
+                4286578687
+              ],
+              "type": "modifier"
+            }
+          },
+          "17": {
+            "enabled": false
+          },
+          "176": {
+            "enabled": false,
+            "value": {
+              "type": "SAE1.0"
+            }
+          },
+          "18": {
+            "enabled": false
+          },
+          "19": {
+            "enabled": false
+          },
+          "20": {
+            "enabled": false
+          },
+          "21": {
+            "enabled": false
+          },
+          "22": {
+            "enabled": false
+          },
+          "23": {
+            "enabled": false
+          },
+          "24": {
+            "enabled": false
+          },
+          "25": {
+            "enabled": false
+          },
+          "26": {
+            "enabled": false
+          },
+          "60": {
+            "enabled": false,
+            "value": {
+              "parameters": [
+                32,
+                49,
+                262144
+              ],
+              "type": "standard"
+            }
+          },
+          "61": {
+            "enabled": false,
+            "value": {
+              "parameters": [
+                32,
+                49,
+                786432
+              ],
+              "type": "standard"
+            }
+          },
+          "64": {
+            "enabled": false,
+            "value": {
+              "parameters": [
+                32,
+                49,
+                1048576
+              ],
+              "type": "standard"
+            }
+          },
+          "79": {
+            "enabled": true,
+            "value": {
+              "parameters": [
+                65535,
+                123,
+                8650752
+              ],
+              "type": "standard"
+            }
+          },
+          "80": {
+            "enabled": true,
+            "value": {
+              "parameters": [
+                65535,
+                123,
+                8781824
+              ],
+              "type": "standard"
+            }
+          },
+          "81": {
+            "enabled": true,
+            "value": {
+              "parameters": [
+                65535,
+                124,
+                8650752
+              ],
+              "type": "standard"
+            }
+          },
+          "82": {
+            "enabled": true,
+            "value": {
+              "parameters": [
+                65535,
+                124,
+                8781824
+              ],
+              "type": "standard"
+            }
+          }
+        }
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.systemuiserver",
+      "values": {
+        "NSStatusItem Visible Item-0": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.apple.universalaccess",
+      "values": {
+        "grayscale": false,
+        "increaseContrast": null,
+        "reduceMotion": null,
+        "reduceTransparency": null
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.electron.dockerdesktop",
+      "values": {
+        "NSStatusItem Preferred Position Item-0": 473.0
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.electron.wispr-flow",
+      "values": {
+        "NSStatusItem Preferred Position Item-0": 40.0
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.openai.sky.CUAService",
+      "values": {
+        "NSStatusItem VisibleCC Item-0": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "com.superlogical.rex",
+      "values": {
+        "NSStatusItem VisibleCC Item-0": false
+      }
+    },
+    {
+      "current_host": false,
+      "domain": "~/Library/Group Containers/group.com.apple.controlcenter/Library/Preferences/group.com.apple.controlcenter",
+      "values": {
+        "showSpotlight": false
+      }
+    },
+    {
+      "current_host": true,
+      "domain": "NSGlobalDomain",
+      "values": {
+        "NSStatusItemSelectionPadding": null,
+        "NSStatusItemSpacing": null,
+        "com.apple.trackpad.enableSecondaryClick": true,
+        "com.apple.trackpad.fiveFingerPinchSwipeGesture": 2,
+        "com.apple.trackpad.fourFingerHorizSwipeGesture": 2,
+        "com.apple.trackpad.fourFingerPinchSwipeGesture": 2,
+        "com.apple.trackpad.fourFingerVertSwipeGesture": 2,
+        "com.apple.trackpad.momentumScroll": true,
+        "com.apple.trackpad.pinchGesture": true,
+        "com.apple.trackpad.rotateGesture": true,
+        "com.apple.trackpad.scrollBehavior": 2,
+        "com.apple.trackpad.threeFingerDragGesture": false,
+        "com.apple.trackpad.threeFingerHorizSwipeGesture": 2,
+        "com.apple.trackpad.threeFingerTapGesture": 2,
+        "com.apple.trackpad.threeFingerVertSwipeGesture": 2,
+        "com.apple.trackpad.twoFingerDoubleTapGesture": 1,
+        "com.apple.trackpad.twoFingerFromRightEdgeSwipeGesture": 3
+      }
+    },
+    {
+      "current_host": true,
+      "domain": "com.apple.controlcenter",
+      "values": {
+        "AccessibilityShortcuts": null,
+        "AirDrop": null,
+        "Battery": null,
+        "BatteryShowPercentage": null,
+        "Bluetooth": null,
+        "Display": null,
+        "FocusModes": null,
+        "KeyboardBrightness": null,
+        "NowPlaying": null,
+        "RemoteLiveActivitiesEnabled": null,
+        "ScreenMirroring": null,
+        "SolariumBentoBox": 8,
+        "Sound": null,
+        "UserSwitcher": 0,
+        "VoiceControl": 8,
+        "WiFi": null
+      }
+    }
+  ]
+}

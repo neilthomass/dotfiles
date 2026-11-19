@@ -1,3 +1,4 @@
+
 // Zed settings
 //
 // For information on how to configure Zed, see the Zed
@@ -13,7 +14,14 @@
     "trust_all_worktrees": true
   },
   "redact_private_values": true,
-  "disable_ai": true,
+  "disable_ai": false,
+  "feature_flags": {
+    "tabular-data-preview": "on",
+    "notebooks": "on",
+  },
+  "auto_install_extensions": {
+    "haskell": true,
+  },
   "project_panel": {
     "dock": "right"
   },
@@ -24,6 +32,10 @@
     "dock": "left"
   },
   "agent": {
+    "sandbox_permissions": {
+      "allow_unsandboxed": true
+    },
+    "enable_feedback": false,
     "dock": "right",
     "favorite_models": [],
     "model_parameters": []
@@ -55,8 +67,21 @@
       "show_completions_on_input": true,
       "use_autoclose": true,
     },
+    "Python": {
+      "language_servers": ["ty", "ruff"],
+      "show_completions_on_input": true,
+      "use_autoclose": true,
+    },
   },
   "lsp": {
+    "hls": {
+      "binary": {
+        "path": "/Users/neilthomas/.ghcup/bin/haskell-language-server-wrapper",
+        "env": {
+          "PATH": "/Users/neilthomas/.ghcup/bin:/Users/neilthomas/.cabal/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        },
+      },
+    },
     "clangd": {
       "binary": {
         // Apple clangd 16 cannot parse Homebrew GCC 16's libstdc++ headers.
