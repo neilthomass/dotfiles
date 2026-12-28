@@ -64,11 +64,11 @@ end
 
 local maps = {
   [{ "ctrl" }] = {
-    -- Arrow keys
-    ["h"] = "left",
+    -- Move one word horizontally or one row vertically.
+    ["h"] = "alt-left",
     ["j"] = "down",
     ["k"] = "up",
-    ["l"] = "right",
+    ["l"] = "alt-right",
 
     -- Characters
     ["y"] = "shift-`",
@@ -87,11 +87,6 @@ local maps = {
     ["-"] = "alt-shift-—",
   },
 
-  [{ "ctrl", "shift" }] = {
-    -- Jump to the beginning or end of a document.
-    ["j"] = "cmd-down",
-    ["k"] = "cmd-up",
-  },
   [{ "ctrl", "cmd" }] = {
 
     -- Cycle backward through tabs

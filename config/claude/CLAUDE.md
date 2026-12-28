@@ -8,7 +8,9 @@ Hammerspoon handles these global shortcuts on this machine. The descriptions ass
 | Ctrl+M | Delete the previous character |
 | Ctrl+, | Delete the next character |
 | Ctrl+. | Delete the next word |
-| Ctrl+Shift+J | Jump to the end of the document |
-| Ctrl+Shift+K | Jump to the beginning of the document |
+| Ctrl+H | Move one word left |
+| Ctrl+J | Move one row down |
+| Ctrl+K | Move one row up |
+| Ctrl+L | Move one word right |
 
 The comma and period bindings use the unshifted keys labeled < and >.
