@@ -41,6 +41,7 @@ tap "nikitabobko/tap"         # source for aerospace
 # ── GUI apps / casks ─────────────────────────────────────────
 cask "nikitabobko/tap/aerospace" # i3-like tiling window manager
 cask "ghostty"                # GPU terminal emulator
+cask "hammerspoon"            # macOS hotkeys and automation
 cask "karabiner-elements"     # keyboard customizer
 cask "visual-studio-code"     # VS Code
 cask "vorssaint"             # menu-bar toolkit
